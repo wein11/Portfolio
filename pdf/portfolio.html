@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Santiago Weinbinder - Portfolio</title>
+<style>
+@page { size: A4; margin: 0; }
+:root { --ink:#191919; --bone:#efedea; --stone:#e3e1de; }
+* { box-sizing:border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin:0; color:var(--ink); background:var(--bone); font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; font-size:10pt; line-height:1.4; letter-spacing:-0.005em; }
+h1,h2,h3,h4,p,ul,ol { margin:0; font-weight:400; }
+.page { height:297mm; padding:16mm; break-after:page; overflow:hidden; }
+.page:last-child { break-after:auto; }
+.cover {  display:flex; flex-direction:column; justify-content:space-between; }
+.cover h1 { font-size:64pt; line-height:0.86; letter-spacing:-0.05em; text-transform:uppercase; margin-top:28mm; }
+.cover .lede { font-size:15pt; line-height:1.25; max-width:120mm; letter-spacing:-0.01em; }
+.label { font-size:8pt; text-transform:uppercase; letter-spacing:0.08em; }
+h2 { font-size:34pt; line-height:0.9; letter-spacing:-0.045em; text-transform:uppercase; margin-bottom:9mm; }
+h2 sup { font-size:11pt; letter-spacing:0; vertical-align:top; margin-left:2mm; }
+.cols { display:grid; grid-template-columns:repeat(3,1fr); gap:8mm; }
+.cols h3 { font-size:8pt; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:2mm; }
+.sell { display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; margin-top:6mm; }
+.sell div { border-top:1.2pt solid var(--ink); padding-top:3mm; }
+.sell h3 { font-size:15pt; letter-spacing:-0.02em; margin-bottom:2mm; }
+.sell p { font-size:9pt; }
+.intro { font-size:12pt; line-height:1.3; max-width:150mm; margin-bottom:6mm; }
+.row { display:grid; grid-template-columns:12mm 1fr; border-top:0.6pt solid var(--ink); padding:3mm 0; break-inside:avoid; }
+.row .n { font-size:8pt; padding-top:1mm; }
+.row h4 { font-size:12.5pt; letter-spacing:-0.015em; margin-bottom:1mm; }
+.meta { font-size:8pt; margin-top:1.5mm; opacity:.75; }
+.sites { display:grid; grid-template-columns:repeat(3,1fr); gap:8mm 6mm; }
+.site { break-inside:avoid; }
+.site img { width:100%; height:auto; display:block; background:var(--stone); margin-bottom:2mm; }
+.site h4 { font-size:11pt; margin-bottom:1mm; }
+.site p { font-size:8.5pt; }
+.edu { list-style:none; padding:0; }
+.edu li { display:grid; grid-template-columns:32mm 1fr; border-top:0.6pt solid var(--ink); padding:2.6mm 0; break-inside:avoid; }
+.edu .d { font-size:8pt; text-transform:uppercase; letter-spacing:0.06em; padding-top:1mm; }
+.edu h4 { font-size:11.5pt; margin-bottom:0.5mm; }
+.contact { margin-top:12mm; font-size:15pt; letter-spacing:-0.01em; }
+</style></head><body>
+
+<section class="page cover">
+  <div class="label">Portfolio · 2026</div>
+  <div>
+    <h1>Santiago<br>Weinbinder</h1>
+    <p class="lede" style="margin-top:10mm">Automatizo lo repetitivo, diseño lo visible.</p>
+  </div>
+  <div>
+    <p class="lede" style="font-size:11pt;max-width:130mm">En Necod llevo el e-commerce, construyo las herramientas que lo hacen andar y vendo software médico. Vengo del diseño, así que cada herramienta tiene que entenderse sin explicarla.</p>
+    <p class="label" style="margin-top:8mm">santiwei2805@gmail.com &nbsp;·&nbsp; LinkedIn &nbsp;·&nbsp; github.com/wein11</p>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Hoy</h2>
+  <div class="cols">
+    <div><h3>E-commerce</h3><p>Manejo las tiendas de NCD Biomédicos y Protein Store en Mercado Libre y Tienda Nube: publicaciones, precios, stock y publicidad.</p></div>
+    <div><h3>Tecnología</h3><p>Si una tarea se repite, la automatizo: asistentes con IA, sistemas internos y sitios web, usados por gente real en Necod.</p></div>
+    <div><h3>Ventas de software</h3><p>Vendo software médico de tres fabricantes a través de NecApp, la unidad de tecnología de Necod.</p></div>
+  </div>
+
+  <h2 style="margin-top:14mm">Software médico<sup>(3)</sup></h2>
+  <p class="intro">Ahora vendo estos tres softwares. Mi parte: armar la oferta y su sitio, conseguir y seguir los contactos con una herramienta propia, estudiar los manuales técnicos para poder explicar cada producto, y hacer la instalación y el soporte técnico posterior.</p>
+  <div class="sell">
+    <div><h3>NeuroEars</h3><p>Equipos Anna y Thera para evaluar el sistema vestibular y diagnosticar el vértigo.</p></div>
+    <div><h3>Vicon</h3><p>Captura de movimiento: cámaras y software para analizar marcha, carrera y fuerza, armados en combos según la aplicación.</p></div>
+    <div><h3>Micromar AimPlan</h3><p>Software para planificar cirugías estereotáxicas. A partir de tomografía y resonancia calcula las coordenadas del blanco y las trayectorias, y puede superponer un atlas estereotáxico (útil en estimulación cerebral profunda). Funciona en Windows, sin servidor. Versión 1.0.7.</p></div>
+  </div>
+  <p class="meta" style="margin-top:6mm">Con instalación, capacitación y soporte técnico posterior. El sitio está en español, inglés y portugués: necapp.vercel.app</p>
+</section>
+
+<section class="page">
+  <h2>Sistemas<sup>(12)</sup></h2>
+  <p class="intro">Automatizaciones, herramientas internas y apps. Van sin capturas porque muchas trabajan con datos reales de clientes.</p>
+  <div class="row"><span class="n">01</span><div><h4>Lector de cotizaciones</h4><p>Los pedidos de cotización llegaban por mail y dependían de que alguien los viera a tiempo. Ahora cada mail se lee solo, una IA lo clasifica y saca los productos pedidos, y los vendedores lo siguen en un tablero con recordatorios. Lo usan 9 personas.</p><p class="meta">Necod &nbsp;·&nbsp; n8n · FastAPI · React · PostgreSQL · Docker · IA &nbsp;·&nbsp; En uso</p></div></div>
+<div class="row"><span class="n">02</span><div><h4>Asistente de Mercado Libre</h4><p>Las preguntas, ventas y reclamos de Mercado Libre dependían de que alguien mirara la cuenta. Ahora llegan por Telegram, con un borrador de respuesta hecho por IA que solo se envía si lo apruebo. Además, un reporte diario cruza el stock con las publicaciones para detectar las que están pausadas sin stock.</p><p class="meta">Necod &nbsp;·&nbsp; FastAPI · PostgreSQL · Telegram · IA &nbsp;·&nbsp; En uso</p></div></div>
+<div class="row"><span class="n">03</span><div><h4>Control de stock</h4><p>Controla el stock del equipamiento médico del depósito: registra ingresos y egresos, genera alertas, manda un reporte semanal por mail y tiene usuarios con distintos roles. Lo armé una vez y después hice varias versiones iguales, una por depósito, como la de Kinemin y la del Full de Mercado Libre.</p><p class="meta">Necod &nbsp;·&nbsp; Node.js · Express · PostgreSQL · Supabase &nbsp;·&nbsp; En uso</p></div></div>
+<div class="row"><span class="n">04</span><div><h4>Cotizadores de precios</h4><p>Calculan el precio de venta en Mercado Libre a partir de la comisión, el envío, Full, el IVA y la publicidad, y devuelven el precio que deja el margen buscado. Las cuentas están cubiertas por tests.</p><p class="meta">Necod &nbsp;·&nbsp; JavaScript · HTML · Node &nbsp;·&nbsp; En uso</p></div></div>
+<div class="row"><span class="n">05</span><div><h4>Reporte de costos mensuales</h4><p>Junta las exportaciones del ERP, una por centro de costo, y arma el Excel de costos del mes con subtotales y listo para presentar. Se usa con doble clic, sin instalar nada.</p><p class="meta">Necod &nbsp;·&nbsp; Python · Excel &nbsp;·&nbsp; En uso</p></div></div>
+<div class="row"><span class="n">06</span><div><h4>Seguimiento de leads</h4><p>Tablero para seguir los leads de dos marcas: a quién se le escribió, en qué quedó cada uno y cuánto falta para la meta de 5 por día. Lo armé para que mi compañero y yo no perdamos el hilo de cada contacto.</p><p class="meta">Necod &nbsp;·&nbsp; React · TypeScript · Supabase · Vercel &nbsp;·&nbsp; En uso</p></div></div>
+<div class="row"><span class="n">07</span><div><h4>Gestor de tareas</h4><p>Bot de Telegram y tablero para mis tareas del trabajo y la facultad. Avisa a la hora indicada y sigue insistiendo cada dos horas hasta que marco la tarea como hecha.</p><p class="meta">Proyecto personal &nbsp;·&nbsp; Python · FastAPI · React · PostgreSQL · Telegram &nbsp;·&nbsp; En uso</p></div></div>
+</section>
+
+<section class="page">
+  <p class="label" style="margin-bottom:6mm">Sistemas (continuación)</p>
+  <div class="row"><span class="n">08</span><div><h4>Asistente de WhatsApp</h4><p>Responde a clientes con el precio y el stock en vivo de la tienda, le pasa a una persona cualquier consulta médica y retoma los carritos abandonados.</p><p class="meta">Protein Store &nbsp;·&nbsp; n8n · Claude · WhatsApp · Tienda Nube &nbsp;·&nbsp; Prototipo</p></div></div>
+<div class="row"><span class="n">09</span><div><h4>Tasaciones</h4><p>Estima el valor de una propiedad en CABA y GBA cruzando avisos publicados, el costo de construcción y noticias del mercado, y entrega un informe en PDF.</p><p class="meta">Proyecto personal &nbsp;·&nbsp; Node.js · Python · PostgreSQL · Claude &nbsp;·&nbsp; Prototipo</p></div></div>
+<div class="row"><span class="n">10</span><div><h4>fulbito</h4><p>App para armar equipos parejos en un partido entre amigos, anotar los resultados y llevar las estadísticas de cada jugador.</p><p class="meta">Proyecto personal &nbsp;·&nbsp; React Native · Expo · TypeScript · SQLite &nbsp;·&nbsp; En desarrollo</p></div></div>
+<div class="row"><span class="n">11</span><div><h4>MGW</h4><p>Plataforma de descubrimiento musical: perfiles de artistas, catálogo de beats, colaboraciones y desafíos semanales con jurado. Hicimos el backend en equipo, con 196 tests.</p><p class="meta">UADE, equipo de 4 &nbsp;·&nbsp; Java · Spring Boot · MySQL &nbsp;·&nbsp; Entregado</p></div></div>
+<div class="row"><span class="n">12</span><div><h4>CodeLens</h4><p>App para seguir el avance de proyectos de desarrollo de software.</p><p class="meta">UADE, en equipo &nbsp;·&nbsp; Python &nbsp;·&nbsp; Entregado</p></div></div>
+</section>
+
+<section class="page">
+  <h2>Sitios<sup>(7)</sup></h2>
+  <div class="sites"><div class="site"><img src="../img/PaginaNecod.png" alt=""><h4>Necod</h4><p>Experiencia de usuario pensada para que encontrar un producto médico lleve menos clics y menos tiempo.</p><p class="meta">Diseño UX &nbsp;·&nbsp; necod.com.ar</p></div>
+<div class="site"><img src="../img/Checklab pagina.png" alt=""><h4>CheckLab</h4><p>Sitio para una startup de análisis de agua, con los tipos de análisis y las preguntas frecuentes a mano.</p><p class="meta">Diseño y desarrollo web &nbsp;·&nbsp; checklab.com.ar</p></div>
+<div class="site"><img src="../img/Pagina cabelma 2.png" alt=""><h4>Cabelma</h4><p>Rediseño completo del sitio y de su contenido.</p><p class="meta">Rediseño &nbsp;·&nbsp; cabelma.com</p></div>
+<div class="site"><img src="../img/Pagina cabelma.png" alt=""><h4>Cabelma Servicios</h4><p>Sitio para la nueva unidad de negocio de la empresa.</p><p class="meta">Diseño web &nbsp;·&nbsp; cabelmaservicios.com</p></div>
+<div class="site"><img src="../img/Acquaro spa.png" alt=""><h4>Acquaro Spa</h4><p>Sitio para un centro de belleza, con sus servicios y un contacto directo.</p><p class="meta">Diseño y desarrollo web &nbsp;·&nbsp; acquarospa.com.ar</p></div>
+<div class="site"><img src="../img/DeleParfum.png" alt=""><h4>Dele Parfum</h4><p>Tienda de decants de perfumes de autor. La diseñé, la desarrollé y le armé el SEO técnico para que Google la encuentre.</p><p class="meta">Diseño y desarrollo web &nbsp;·&nbsp; deleparfum.com.ar</p></div>
+<div class="site"><img src="../img/NecApp.png" alt=""><h4>NecApp</h4><p>Sitio de la unidad de tecnología de Necod: equipos para diagnosticar el vértigo y capturar el movimiento. Está en español, inglés y portugués.</p><p class="meta">Diseño y desarrollo web &nbsp;·&nbsp; necapp.vercel.app</p></div></div>
+</section>
+
+<section class="page">
+  <h2>Formación</h2>
+  <ul class="edu"><li><span class="d">En curso</span><div><h4>Licenciatura en Gestión de Tecnología de la Información</h4><p>UADE, Universidad Argentina de la Empresa.</p></div></li>
+<li><span class="d">2026</span><div><h4>Claude Code</h4><p>Anthropic Academy. Cursos sobre cómo trabajar con agentes de IA en proyectos de software.</p></div></li>
+<li><span class="d">2025</span><div><h4>Cybersecurity Fundamentals</h4><p>IBM SkillsBuild. Tipos de ataque, ingeniería social, criptografía y cómo las organizaciones previenen y responden a incidentes.</p></div></li>
+<li><span class="d">2025</span><div><h4>Clic de Mercado Libre</h4><p>El programa de formación de Mercado Libre para vendedores.</p></div></li>
+<li><span class="d">2024</span><div><h4>Google Ads</h4><p>Cursos de Google sobre campañas de publicidad online.</p></div></li>
+<li><span class="d">2023</span><div><h4>Diseño y desarrollo web</h4><p>Coderhouse. Photoshop e Illustrator (nota 10), desarrollo web con HTML, CSS, Git y SASS (nota 9) y JavaScript.</p></div></li>
+<li><span class="d">Noviembre 2022</span><div><h4>Inglés avanzado</h4><p>Cambridge English Advanced, con un puntaje global de 164.</p></div></li>
+<li><span class="d">Noviembre 2022</span><div><h4>Secundario técnico en Diseño</h4><p>Escuela ORT, Buenos Aires. Egresé con honores y un promedio de 7,6.</p></div></li></ul>
+  <h2 style="margin-top:16mm">Hacia dónde voy</h2>
+  <p class="intro">Quiero liderar proyectos de tecnología: entender el problema del negocio, definir la solución y llevarla hasta que la use gente real.</p>
+  <p class="contact">Hablemos.<br>santiwei2805@gmail.com</p>
+</section>
+</body></html>
