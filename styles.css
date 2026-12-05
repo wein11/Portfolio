@@ -305,6 +305,7 @@ html:lang(es) .line-tilde { margin-top: -0.02em; }
   .w-d { grid-column: 2 / span 5; }
   .w-e { grid-column: 7 / span 6; margin-top: 160px; }
   .w-f { grid-column: 3 / span 8; }
+  .w-g { grid-column: 1 / span 6; }
 }
 
 /* ---------- Herramientas ---------- */

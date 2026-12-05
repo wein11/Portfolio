@@ -95,6 +95,18 @@ El usuario pidió reescribir casi todos los textos (el perfil había quedado de 
 - CodeLens pasó de Sitios a Sistemas; su lugar en la grilla lo tomó Dele Parfum (captura sacada del sitio publicado con Chrome headless a 2000 por 1000).
 - Textos revisados con la skill `humanizer` del repo.
 
+### 3.5 Más proyectos (diciembre 2026)
+
+El usuario pidió sumar lo que faltaba respecto de sus proyectos en producción. Decisiones:
+
+- **Sistemas pasó de 8 a 12.** Nuevos: Asistente de Mercado Libre (02), Control de stock (03), Seguimiento de leads (06) y Gestor de tareas (07). El orden va de lo más usado en Necod a lo personal y académico.
+- **Control de stock agrupa varios clones** (MedStock, Kinemin y el de Full de Mercado Libre) en un solo ítem, y lo dice en el texto ("hice varias versiones iguales, una por depósito").
+- **Sitios pasó de 6 a 7** con NecApp (`img/NecApp.png`, captura de https://necapp.vercel.app con Chrome headless a 2000 por 1000). Clase `.w-g`, columnas 1 a 6.
+- **Quedaron afuera a propósito:** aw-store, rota, stock dashboard (decisión del usuario), el asistente de WhatsApp de NCD (pendiente de seguir, sin código todavía) y las herramientas internas (status-mod, backup del VPS).
+- **Software médico en Perfil:** una sola frase en la columna "Hoy" (clave `profile.now`): vende NeuroEars, Vicon y Micromar a través de NecApp y se ocupa de la instalación y el soporte técnico. El usuario confirmó que puede nombrarlos. No hay sección propia: el detalle vive en NecApp.
+- **PDFs:** `pdf/portfolio.html`, `pdf/cv-es.html` y `pdf/cv-en.html` (A4, mismos tokens monocromo) se imprimen con Chrome headless (`--print-to-pdf --no-pdf-header-footer`). No se publican con el sitio (`.vercelignore` es una lista blanca). Si cambian los proyectos del sitio hay que regenerar el PDF.
+- Las claves en inglés nuevas son `sys.ml.*`, `sys.stock.*`, `sys.lead.*`, `sys.task.*` y `necapp.*`. No siguen el número de orden: renumerar los `sys-num` no obliga a tocar `i18n.js`.
+
 ---
 
 ## 4. Qué skills se usaron y para qué
@@ -173,8 +185,8 @@ Capas (z-index): 10 menú móvil, 20 navegación, 30 skip link, 39 rastro del cu
 | Menú móvil | `#menu` | Panel negro a pantalla completa, se abre con `clip-path`. Usa `inert` cuando está cerrado; cierra con Escape, con un link o al pasar a escritorio. |
 | Hero | (sin id, `.hero`) | Solo tipografía, 4 renglones: "Automatizo / lo repetitivo, / diseño / lo visible". Pie con metadato y link "Ver proyectos" (a `#systems`). |
 | Perfil | `#profile` | Grilla de 12 columnas desde 900px: retrato en columnas 1 a 4 (sticky), texto en 6 a 12. Texto grande + tres columnas (Hoy, Estudio, Hacia dónde voy). |
-| Sistemas | `#systems` | Índice tipográfico sin capturas (muchos proyectos usan datos reales de clientes, a propósito no se muestran). Título display con contador `(8)`, intro y `<ol class="sys-list">`: cada `.sys-item` tiene número, título, descripción problema/resultado, link a código si es público, y un `<dl>` con Para, Con (stack) y Estado. Desde 900px: número en columna 1, texto en 2 a 7, metadatos en 9 a 12. |
-| Sitios | `#experience` | Título "Sitios" con contador `(6)`. Grilla asimétrica de 12 columnas con clases `.w-a` a `.w-f`. Cada tarjeta es un `<a>` entero. El id viejo se mantiene para no romper links. |
+| Sistemas | `#systems` | Índice tipográfico sin capturas (muchos proyectos usan datos reales de clientes, a propósito no se muestran). Título display con contador `(12)`, intro y `<ol class="sys-list">`: cada `.sys-item` tiene número, título, descripción problema/resultado, link a código si es público, y un `<dl>` con Para, Con (stack) y Estado. Desde 900px: número en columna 1, texto en 2 a 7, metadatos en 9 a 12. |
+| Sitios | `#experience` | Título "Sitios" con contador `(7)`. Grilla asimétrica de 12 columnas con clases `.w-a` a `.w-g`. Cada tarjeta es un `<a>` entero. El id viejo se mantiene para no romper links. |
 | Herramientas | `#tools` | Marquee CSS con dos grupos idénticos (`.marquee-group`). El segundo se oculta con movimiento reducido. Texto accesible aparte en `.sr-only`. |
 | Formación | `#education` | Superficie invertida. `<ol>` de 8 ítems, del más nuevo al más viejo; desde 1100px hay 3 columnas y el primero ocupa 2 columnas por 1 fila (2 + 7 = 9 celdas, 3 filas exactas). Los 3 cursos de Coderhouse van en un solo ítem con 3 links (`.edu-links`). |
 | Contacto | `#contact` | "Hablemos", mail grande, LinkedIn y GitHub. |
@@ -249,7 +261,7 @@ Todo está en `main.js`. Las animaciones de contenido están dentro de `gsap.mat
 
 Primero decidí dónde va: si es un sitio web publicado con captura, va en **Sitios**. Si es una herramienta interna, automatización o app (sobre todo si maneja datos reales), va en **Sistemas**, sin captura.
 
-**En Sistemas:** copiá un `<li class="sys-item">`, renumerá (`sys-num`), escribí la descripción como problema y resultado con cifras reales si las hay, completá Para, Con y Estado (reutilizá `sys.for`, `sys.stack`, `sys.status`, `st.*`, `sys.personal`, `code`), agregá las claves en inglés y actualizá el `(8)`. Nunca cifras ni nombres de clientes.
+**En Sistemas:** copiá un `<li class="sys-item">`, renumerá (`sys-num`), escribí la descripción como problema y resultado con cifras reales si las hay, completá Para, Con y Estado (reutilizá `sys.for`, `sys.stack`, `sys.status`, `st.*`, `sys.personal`, `code`), agregá las claves en inglés y actualizá el `(12)`. Nunca cifras ni nombres de clientes.
 
 **En Sitios:**
 
@@ -257,7 +269,7 @@ Primero decidí dónde va: si es un sitio web publicado con captura, va en **Sit
 2. Imagen en `img/`, con `width` y `height` reales, `loading="lazy"`, `decoding="async"` y un `alt` con `data-i18n-alt`.
 3. Descripción con `data-i18n`, etiqueta con `data-i18n` (reutilizá `tag.*` si aplica).
 4. Agregá las claves en inglés en `i18n.js`.
-5. Actualizá el contador `(6)` del título.
+5. Actualizá el contador `(7)` del título.
 6. Definí la posición en la grilla en `styles.css` (bloque `@media (min-width: 768px)` de `.w-a` a `.w-f`). Mantené la asimetría y evitá que queden huecos raros.
 
 ### Agregar un ítem de formación
@@ -329,3 +341,11 @@ Se genera una copia del sitio en la carpeta temporal, adaptada a las reglas de a
 - **Hooks de Impeccable**: si el usuario quiere el detector de diseño automático, tiene que correr `npx impeccable install --providers=claude --scope=project` en su máquina.
 - **SEO**: la versión en inglés depende de JavaScript. Si importa que Google indexe el inglés, habría que generar una página `en/index.html` estática.
 - **Color de acento**: el usuario podría pedir uno para el hover del texto. Hoy es inversión monocroma por regla del DESIGN.md.
+
+## 3.6 SEO, dominio y CV (4 dic 2026)
+
+- Dominio: `https://santiagoweinbinder.info` (canonical, og:url, sitemap, hreflang, JSON-LD Person). Sin verificar desde el entorno de Claude: confirmar que abre.
+- Imágenes de `index.html` pasadas a WebP con nombres sin espacios (`img/necod.webp`, etc.). Los PNG viejos siguen en `img/` sin uso: borrarlos si Santiago quiere (hoy se despliegan igual por `!img`).
+- `img/og.png` (1200x630) para vista previa al compartir; `robots.txt` y `sitemap.xml` nuevos.
+- CV descargable en `cv/Santiago-Weinbinder-CV-ES.pdf` y `-EN.pdf`, linkeados en Contacto (`cv.es`, `cv.en`). Se regeneran desde `pdf/cv-es.html` y `pdf/cv-en.html`.
+- Texto de LinkedIn en `pdf/linkedin.md`.
