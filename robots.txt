@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://santiagoweinbinder.info/sitemap.xml
+Sitemap: https://santiagoweinbinder.com.ar/sitemap.xml

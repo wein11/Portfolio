@@ -2,7 +2,7 @@
 
 Cómo usarlo: andá sección por sección en este orden. Cada una dice dónde va y qué reemplaza.
 Fuentes: portfolio, CV y lo que me contaste. No se usó el LinkedIn viejo.
-Link del portfolio: https://portfolio-ebon-tau-53.vercel.app (cambiar a santiagoweinbinder.info cuando cargue).
+Link del portfolio: https://santiagoweinbinder.com.ar.
 
 ## 0. Orden recomendado de secciones (Perfil, "Reordenar secciones")
 
@@ -47,9 +47,7 @@ Vengo del diseño, así que me importa que cada herramienta se entienda sin expl
 
 Estudio Gestión de Tecnología de la Información en UADE y quiero llegar a liderar proyectos de tecnología: entender el problema del negocio, definir la solución y llevarla hasta que la use gente real.
 
-No busco empleo activamente, pero me gusta charlar con equipos que trabajen en automatización, e-commerce o tecnología aplicada a salud.
-
-Portfolio: https://portfolio-ebon-tau-53.vercel.app
+Portfolio: https://santiagoweinbinder.com.ar
 
 **EN** (para la versión en inglés del perfil):
 
@@ -61,9 +59,7 @@ I come from design, so I care that every tool makes sense without an explanation
 
 I'm studying Information Technology Management at UADE and I want to lead technology projects: understand the business problem, shape the solution and see it through until real people use it.
 
-I'm not actively looking for a job, but I like talking to teams working on automation, e-commerce or technology applied to health.
-
-Portfolio: https://portfolio-ebon-tau-53.vercel.app
+Portfolio: https://santiagoweinbinder.com.ar
 
 ---
 
@@ -253,4 +249,3 @@ No pude ver tu perfil actual, así que revisá a mano:
 1. Cargo formal en Necod (el título de Experiencia es mío).
 2. Proyecto de monitoreo y trazabilidad del perfil viejo: no incluido, no sé cuál es.
 3. Años reales de los 3 proyectos de la sección 8.
-4. Cambiar el link por santiagoweinbinder.info cuando cargue.
