@@ -209,7 +209,7 @@ html:lang(es) .line-tilde { margin-top: -0.02em; }
 .profile-body 
 .profile-photo {
   width: min(72%, 420px);
-  aspect-ratio: 473 / 517;
+  aspect-ratio: 895 / 1120;
   overflow: hidden;
   background: var(--surface);
 }
@@ -306,6 +306,7 @@ html:lang(es) .line-tilde { margin-top: -0.02em; }
   .w-e { grid-column: 7 / span 6; margin-top: 160px; }
   .w-f { grid-column: 3 / span 8; }
   .w-g { grid-column: 1 / span 6; }
+  .w-h { grid-column: 8 / span 5; margin-top: 160px; }
 }
 
 /* ---------- Herramientas ---------- */
