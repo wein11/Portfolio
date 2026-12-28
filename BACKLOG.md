@@ -344,8 +344,14 @@ Se genera una copia del sitio en la carpeta temporal, adaptada a las reglas de a
 
 ## 3.6 SEO, dominio y CV (4 dic 2026)
 
-- Dominio: `https://santiagoweinbinder.info` (canonical, og:url, sitemap, hreflang, JSON-LD Person). Sin verificar desde el entorno de Claude: confirmar que abre.
+- Dominio: ver 3.7 (canonical, og:url, sitemap, hreflang, JSON-LD Person).
 - Imágenes de `index.html` pasadas a WebP con nombres sin espacios (`img/necod.webp`, etc.). Los PNG viejos siguen en `img/` sin uso: borrarlos si Santiago quiere (hoy se despliegan igual por `!img`).
 - `img/og.png` (1200x630) para vista previa al compartir; `robots.txt` y `sitemap.xml` nuevos.
 - CV descargable en `cv/Santiago-Weinbinder-CV-ES.pdf` y `-EN.pdf`, linkeados en Contacto (`cv.es`, `cv.en`). Se regeneran desde `pdf/cv-es.html` y `pdf/cv-en.html`.
 - Texto de LinkedIn en `pdf/linkedin.md`.
+
+## 3.7 Dominio nuevo y perfil developer (27 dic 2026)
+
+- Dominio principal: `https://santiagoweinbinder.com.ar` (registrado en NIC Argentina, NS `ns1.vercel-dns.com` y `ns2.vercel-dns.com`). `www` redirige 308 al apex. `santiagoweinbinder.info` venció y no se renovó.
+- CV orientado a developer en `pdf/cv-dev-es.html` y `pdf/cv-dev-en.html`, con su PDF al lado. Se manda a mano: el sitio sigue enlazando el CV general de `cv/`.
+- Perfil: la frase principal ahora nombra flujos con IA, backends en Python e integraciones (pedido del usuario).

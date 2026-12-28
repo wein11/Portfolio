@@ -26,7 +26,7 @@ window.I18N_EN = {
 
   'profile.alt': 'Portrait of Santiago Weinbinder',
   'profile.label': 'About',
-  'profile.lead': "I'm Santiago. At Necod I run e-commerce and build the tools that keep it going: AI automations, internal systems and websites. I come from design, so every tool has to make sense without an explanation.",
+  'profile.lead': "I'm Santiago. At Necod I run e-commerce and build the tools that keep it going: AI workflows, Python backends and integrations between systems. I come from design, so every tool has to make sense without an explanation.",
   'profile.now.t': 'Now',
   'profile.now': 'I run the NCD Biomédicos and Protein Store shops on Mercado Libre and Tienda Nube: listings, pricing, stock and ads. If a task keeps repeating, I automate it. I also sell medical software (NeuroEars, Vicon and Micromar) through NecApp, and I handle the installation and technical support.',
   'profile.study.t': 'Studying',

@@ -24,9 +24,7 @@ Vengo del diseño, así que me importa que cada herramienta se entienda sin expl
 
 Estudio Gestión de Tecnología de la Información en UADE y quiero llegar a liderar proyectos de tecnología: entender el problema del negocio, definir la solución y llevarla hasta que la use gente real.
 
-No busco empleo activamente, pero me gusta charlar con equipos que trabajen en automatización, e-commerce o tecnología aplicada a salud.
-
-Portfolio: https://santiagoweinbinder.info
+Portfolio: https://santiagoweinbinder.com.ar
 
 ## Experiencia
 
@@ -63,7 +61,7 @@ Las 3 primeras son las que LinkedIn muestra y usa para buscarte:
 
 ## Destacados (la sección con tarjetas bajo "Acerca de")
 
-1. Portfolio (santiagoweinbinder.info)
+1. Portfolio (santiagoweinbinder.com.ar)
 2. CV en PDF (ES y EN)
 3. NecApp (necapp.vercel.app)
 4. Dele Parfum (deleparfum.com.ar)
@@ -87,5 +85,5 @@ Hola [Nombre], vi que en [Empresa] trabajan con [tema concreto]. Yo automatizo o
 
 1. Proyecto de monitoreo y trazabilidad del LinkedIn viejo: **no incluido**. Si me decís cuál es, lo sumo a Experiencia.
 2. El título "Responsable de e-commerce y automatización" lo armé a partir de cómo describís tu rol. Cambialo si en Necod tu cargo formal es otro.
-3. Confirmá que https://santiagoweinbinder.info abre el portfolio (desde mi entorno no pude comprobarlo).
+3. Confirmá que https://santiagoweinbinder.com.ar abre el portfolio (desde mi entorno no pude comprobarlo).
 4. Subí a Destacados `cv/Santiago-Weinbinder-CV-ES.pdf` y la versión EN.
