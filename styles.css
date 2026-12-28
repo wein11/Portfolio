@@ -209,7 +209,7 @@ html:lang(es) .line-tilde { margin-top: -0.02em; }
 .profile-body 
 .profile-photo {
   width: min(72%, 420px);
-  aspect-ratio: 473 / 517;
+  aspect-ratio: 895 / 1120;
   overflow: hidden;
   background: var(--surface);
 }

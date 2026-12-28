@@ -282,7 +282,7 @@ Español en `index.html`, inglés en `i18n.js` con la misma clave. Respetá el v
 
 ### Cambiar la foto
 
-`img/yo.jpg` (473 por 517). Se usa en Perfil y como favicon y `og:image`. Si cambian las proporciones, actualizá `width`, `height` y el `aspect-ratio` de `.profile-photo` en `styles.css`.
+`img/yo.jpg` (895 por 1120, cambiada el 28/12/2026). Se usa en Perfil, como favicon y en el JSON-LD. Si cambian las proporciones, actualizá `width`, `height` y el `aspect-ratio` de `.profile-photo` en `styles.css`.
 
 ---
 
