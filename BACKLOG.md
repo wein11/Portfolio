@@ -186,7 +186,7 @@ Capas (z-index): 10 menú móvil, 20 navegación, 30 skip link, 39 rastro del cu
 | Hero | (sin id, `.hero`) | Solo tipografía, 4 renglones: "Automatizo / lo repetitivo, / diseño / lo visible". Pie con metadato y link "Ver proyectos" (a `#systems`). |
 | Perfil | `#profile` | Grilla de 12 columnas desde 900px: retrato en columnas 1 a 4 (sticky), texto en 6 a 12. Texto grande + tres columnas (Hoy, Estudio, Hacia dónde voy). |
 | Sistemas | `#systems` | Índice tipográfico sin capturas (muchos proyectos usan datos reales de clientes, a propósito no se muestran). Título display con contador `(12)`, intro y `<ol class="sys-list">`: cada `.sys-item` tiene número, título, descripción problema/resultado, link a código si es público, y un `<dl>` con Para, Con (stack) y Estado. Desde 900px: número en columna 1, texto en 2 a 7, metadatos en 9 a 12. |
-| Sitios | `#experience` | Título "Sitios" con contador `(7)`. Grilla asimétrica de 12 columnas con clases `.w-a` a `.w-g`. Cada tarjeta es un `<a>` entero. El id viejo se mantiene para no romper links. |
+| Sitios | `#experience` | Título "Sitios" con contador `(8)`. Grilla asimétrica de 12 columnas con clases `.w-a` a `.w-h`. Cada tarjeta es un `<a>` entero. El id viejo se mantiene para no romper links. |
 | Herramientas | `#tools` | Marquee CSS con dos grupos idénticos (`.marquee-group`). El segundo se oculta con movimiento reducido. Texto accesible aparte en `.sr-only`. |
 | Formación | `#education` | Superficie invertida. `<ol>` de 8 ítems, del más nuevo al más viejo; desde 1100px hay 3 columnas y el primero ocupa 2 columnas por 1 fila (2 + 7 = 9 celdas, 3 filas exactas). Los 3 cursos de Coderhouse van en un solo ítem con 3 links (`.edu-links`). |
 | Contacto | `#contact` | "Hablemos", mail grande, LinkedIn y GitHub. |
@@ -269,7 +269,7 @@ Primero decidí dónde va: si es un sitio web publicado con captura, va en **Sit
 2. Imagen en `img/`, con `width` y `height` reales, `loading="lazy"`, `decoding="async"` y un `alt` con `data-i18n-alt`.
 3. Descripción con `data-i18n`, etiqueta con `data-i18n` (reutilizá `tag.*` si aplica).
 4. Agregá las claves en inglés en `i18n.js`.
-5. Actualizá el contador `(7)` del título.
+5. Actualizá el contador `(8)` del título.
 6. Definí la posición en la grilla en `styles.css` (bloque `@media (min-width: 768px)` de `.w-a` a `.w-f`). Mantené la asimetría y evitá que queden huecos raros.
 
 ### Agregar un ítem de formación
@@ -355,3 +355,9 @@ Se genera una copia del sitio en la carpeta temporal, adaptada a las reglas de a
 - Dominio principal: `https://santiagoweinbinder.com.ar` (registrado en NIC Argentina, NS `ns1.vercel-dns.com` y `ns2.vercel-dns.com`). `www` redirige 308 al apex. `santiagoweinbinder.info` venció y no se renovó.
 - CV orientado a developer en `pdf/cv-dev-es.html` y `pdf/cv-dev-en.html`, con su PDF al lado. Es el que se descarga del sitio: `cv/Santiago-Weinbinder-CV-ES.pdf` y `-EN.pdf` son copia de esos PDF (aprobado por el usuario). El CV general queda en `pdf/cv-es.html` y `pdf/cv-en.html`, sin publicar.
 - Perfil: la frase principal ahora nombra flujos con IA, backends en Python e integraciones (pedido del usuario).
+
+## 3.8 Capturas y orden de Sitios (28 dic 2026)
+
+- Capturas rehechas de todos los sitios (2000 por 1000, WebP). CheckLab necesita WebGL para que aparezca la escena 3D: no usar `--disable-gpu`.
+- Orden elegido por el usuario: primero Dele Parfum, CheckLab, Cabelma y Acquaro; Necod siempre al final.
+- NCD Biomédicos agregado (`img/ncd-biomedicos.webp`), como tienda que maneja, no como diseño propio. Enlazar con `www`: el dominio sin `www` redirige a necod.com.ar.
