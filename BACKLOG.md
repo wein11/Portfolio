@@ -361,3 +361,7 @@ Se genera una copia del sitio en la carpeta temporal, adaptada a las reglas de a
 - Capturas rehechas de todos los sitios (2000 por 1000, WebP). CheckLab necesita WebGL para que aparezca la escena 3D: no usar `--disable-gpu`.
 - Orden elegido por el usuario: primero Dele Parfum, CheckLab, Cabelma y Acquaro; Necod siempre al final.
 - NCD Biomédicos agregado (`img/ncd-biomedicos.webp`), como tienda que maneja, no como diseño propio. Enlazar con `www`: el dominio sin `www` redirige a necod.com.ar.
+
+## 3.9 Puestos en Necod en el CV de developer (28 dic 2026)
+
+- Necod va en dos puestos, igual que en LinkedIn: diseño gráfico y desarrollo web (abr. 2023 a jun. 2025) y desarrollo de sistemas y e-commerce (jun. 2025 a la actualidad). Fechas confirmadas por el usuario.
